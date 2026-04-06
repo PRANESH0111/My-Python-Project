@@ -1,0 +1,17 @@
+##   Open google chrome
+# import os
+# chrome_path = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+# os.startfile(chrome_path)
+
+# Open google chrome and search for restuarat
+import webbrowser
+import time
+
+# Open Chrome with search query
+query = "best restaurants in Bangalore"
+url = f"https://www.google.com/search?q={query}"
+
+webbrowser.open(url)
+
+time.sleep(5)
+

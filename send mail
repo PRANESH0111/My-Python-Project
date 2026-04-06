@@ -1,0 +1,25 @@
+import smtplib
+
+sender_email = "meetnupranesh@gmail.com"
+receiver_email = "pranesh.nu@gmail.com"
+password = "jeyq tcom ybud rftn"
+
+subject = "sent from Python"
+body = "hello I'm here to help you, what can i do for you ?"
+
+message = f"Subject: {subject}\n\n{body}"
+
+# Connect to Gmail SMTP server
+server = smtplib.SMTP("smtp.gmail.com", 587)
+server.starttls()
+
+# Login
+server.login(sender_email, password)
+
+# Send email
+server.sendmail(sender_email, receiver_email, message)
+
+# Close connection
+server.quit()
+
+print("Email sent successfully!")
